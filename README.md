@@ -1,60 +1,96 @@
-# 👋 Hi, I'm Toji (Nguyễn Văn Toại)
-### Backend Engineer | Distributed Systems & Microservices
+# 👋 Hey, I'm Toji
+### Backend Engineer • Distributed Systems • Game Dev (Side Quest)
 
-I am a software engineer based in Ho Chi Minh City, dedicated to building scalable, resilient, and high-performance backend architectures. My expertise lies in **Go (Golang)** and **Python**, with a strong foundation in event-driven design and cloud-native systems.
-
----
-
-### ⚙️ Backend Expertise
-*The core of my professional work:*
-
-- **Languages:** Go (Golang), Python, Java (Spring Boot)
-- **Architecture:** Microservices, Event-Driven Architecture, Domain-Driven Design (DDD)
-- **Messaging & Stream:** Kafka, RabbitMQ, Webhooks
-- **Databases & Caching:** PostgreSQL, Redis, MongoDB
-- **DevOps:** Docker, CI/CD (GitHub Actions), gRPC, RESTful APIs
+> Building systems that don’t break under pressure.
 
 ---
 
-### 🔥 Featured Backend Projects
+## 🧠 About Me
+I'm a backend engineer based in **Ho Chi Minh City**, focused on designing **scalable, high-concurrency systems**.
 
-#### 🛒 E-commerce Microservices System
-- Scalable backend system built with **Go** following Clean Architecture and DDD principles.
-- Orchestrated service communication using **Kafka** for asynchronous event processing.
-- Optimized for high-throughput traffic and horizontal scalability.
-
-#### 🔗 Secure Webhook Engine
-- Built a high-reliability webhook handler in **Go** supporting Stripe, GitHub, and MoMo.
-- Implemented cryptographic signature verification and an intelligent retry mechanism.
-- Designed for 99.9% delivery reliability under heavy load.
+- ⚙️ Strong in **Go, Python, C#**
+- 🧩 Love **event-driven architecture & distributed systems**
+- 🎮 Game development is my playground (Unity + custom systems)
+- 🏗️ Currently building production-grade backend systems
 
 ---
 
-### 🎮 Creative Passion (Game Development)
-*Where I explore system design in a different dimension:*
+## 🛠️ Tech Stack
 
-- **Primary Project:** *Road to Saigon – 1975* (Historical Tactical Simulation)
-- **Focus:** Gameplay Systems, AI Behavior, and Performance Optimization.
-- **Hardcore Approach:** Custom **HLSL/C#** logic instead of visual editors for maximum control.
+### Backend Core
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+
+### Infrastructure & Data
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apache-kafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 ---
 
-### 📊 Commitment & Activity
-*Proof of my daily hustle and consistent shipping:*
+## 🔥 What I Build
 
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=tojinguyen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Toji's Stats" height="180px" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tojinguyen&theme=tokyonight&hide_border=true" alt="Toji's Streak" height="180px" />
+### 🛒 E-commerce Microservices System
+> High-throughput, event-driven backend architecture
+
+- Built with **Go + Clean Architecture + DDD**
+- Async communication via **Kafka**
+- Designed for **scalability & fault tolerance**
+
+---
+
+### 🔗 Secure Webhook Engine
+> Reliable event ingestion system
+
+- Handles Stripe, GitHub, MoMo webhooks
+- Signature verification (security-first)
+- Retry + failure recovery system
+
+---
+
+### 🎮 Road to Saigon – 1975
+> Tactical simulation game (Unity)
+
+- Focus on **AI behavior & gameplay systems**
+- Custom logic using **C# + HLSL**
+- Minimal reliance on visual tools
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tojinguyen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170px"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tojinguyen&theme=tokyonight&hide_border=true" height="170px"/>
 </p>
 
-### 🐍 Contribution History
-![Snake animation](https://github.com/tojinguyen/tojinguyen/blob/output/github-contribution-grid-snake.svg)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tojinguyen&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-### 📫 Let's Connect
-- **Email:** [your-email@example.com]
-- **LinkedIn:** [Your Profile Link]
-- **Education:** B.S. in Information Technology, Ho Chi Minh City University of Science (HCMUS)
+## 🎯 Engineering Mindset
 
-*"Code for scale, design for impact."*
+- Design for **scale first**, optimize later
+- Prefer **event-driven systems over tight coupling**
+- Build systems that are **observable, testable, and resilient**
+- Avoid overengineering — but never under-architect
+
+---
+
+## 📫 Contact
+
+- 💼 LinkedIn: https://www.linkedin.com/in/toji-dev
+- 📧 Email: toainguyenjob@gmail.com
+
+---
+
+## ⚡ Fun Fact
+Game development keeps me sane while backend chaos pays the bills.
+
+---
+
+> *"Code for scale. Design for impact."*
